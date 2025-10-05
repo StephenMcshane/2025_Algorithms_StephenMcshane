@@ -6,14 +6,14 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  *
  * @author michelle
- */
+*/
 public class UtilitiesIsIdenticalTest {
     
     public UtilitiesIsIdenticalTest() {
     }
     /**
      * Test of isIdentical method, of class NumberUtils.
-     */
+    */
     @Test
     public void testisIdentical() {
         System.out.println("Testing isIdentical where both arrays are identical");

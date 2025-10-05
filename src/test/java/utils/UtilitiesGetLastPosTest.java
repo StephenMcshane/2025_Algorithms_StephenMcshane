@@ -3,18 +3,18 @@ package utils;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
+
 /**
- *
- * @author michelle
- */
+@author michelle;
+*/
 public class UtilitiesGetLastPosTest {
     
     public UtilitiesGetLastPosTest() {
     }
 
     /**
-     * Test of getLastPos method, of class NumberUtils.
-     */
+     Test of getLastPos method, of class NumberUtils.
+    */
 @Test
     public void testGetLastPos() {
         System.out.println("Testing getLastPos where value is in last position");

@@ -7,14 +7,14 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  *
  * @author michelle
- */
+*/
 public class UtilitiesIsEqualTest {
 
     public UtilitiesIsEqualTest() {
     }
     /**
      * Test of isEqual method, of class NumberUtils.
-     */
+    */
     @Test
     public void testisEqual() {
         System.out.println("Testing isEqual where arrays are identical");

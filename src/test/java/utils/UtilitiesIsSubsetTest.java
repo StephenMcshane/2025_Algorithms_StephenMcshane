@@ -7,14 +7,14 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  *
  * @author michelle
- */
+*/
 public class UtilitiesIsSubsetTest {
 
     public UtilitiesIsSubsetTest() {
     }
     /**
      * Test of isSubset method, of class NumberUtils.
-     */
+    */
 
     @Test
     public void testisSubset() {

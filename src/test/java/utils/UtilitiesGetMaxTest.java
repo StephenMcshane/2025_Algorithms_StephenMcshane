@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  *
  * @author michelle
- */
+*/
 public class UtilitiesGetMaxTest {
 
     public UtilitiesGetMaxTest() {
@@ -16,7 +16,7 @@ public class UtilitiesGetMaxTest {
 
     /**
      * Test of getMax method, of class NumberUtils.
-     */
+    */
     @Test
     public void testGetMaxFirstPos() {
         System.out.println("Testing getMax where value is in first position");
